@@ -3,7 +3,7 @@
 
 This vault is a local-first workspace for collecting sources, running investigations, linking threat-intelligence objects, building Obsidian Canvases, and eventually exporting the connected knowledge as STIX 2.1.
 
-> [!warning] Use fictional or sanitized data while this vault and exporter are under development.
+> [!warning] Use fictional or sanitized data in public copies of this vault.
 > Do not commit customer information, credentials, malware samples, personal data, or restricted intelligence.
 
 ## Start here
@@ -31,13 +31,22 @@ This vault is a local-first workspace for collecting sources, running investigat
 - [[Templates/README|Templates]] — workflow and STIX note blueprints used through Obsidian's core Templates plugin.
 - `Exports/` — generated STIX 2.1 Bundles; generated JSON files are not committed.
 
-## Current build status
+## Work with the plugin
 
-Version 0.1 provides the schema-driven STIX property editor plus active-graph
-validation and export. Open [[02 Investigations/Example Investigation|Example
-Investigation]], run **Validate active STIX graph**, and then run **Export
-active STIX graph** twice to confirm stable object identities.
+CTI STIX Workbench 1.0 covers all 42 standalone STIX 2.1 object types and the
+12 predefined SCO extensions. Its schemas, pattern parser, validation, and
+Bundle export run locally without uploading vault content.
 
-The catalog and templates cover every standard STIX 2.1 object and predefined
-SCO extension. The plugin keeps its validation sources pinned and runs entirely
-on the local device.
+1. Run **Create STIX object** and choose an object type.
+2. Run **Edit STIX properties** to complete its structured fields.
+3. Connect context with normal wiki links and declare exportable relationships
+   with entries such as `- stix:uses [[Target note]]`.
+4. Run **Validate active STIX graph** before **Export active STIX graph**.
+
+The plugin also validates and exports a directed STIX Canvas, the current
+folder, or the whole vault. Whole-vault export requires confirmation, skips
+untyped notes, shows progress, and can be cancelled before it writes a Bundle.
+
+Open [[02 Investigations/Example Investigation|Example Investigation]] for a
+fictional walkthrough, then export it twice to confirm that object identities
+remain stable.
