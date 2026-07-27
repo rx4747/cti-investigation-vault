@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+.trash/
+
+# Personal Obsidian settings and installed plugins belong to each local vault.
+.obsidian/
+
+# Exported Bundles are analyst output, never template source.
+Exports/*
+!Exports/README.md
+
+# Credentials and local environment files never belong in a vault template.
+.env
+.env.*
+*.key
+*.p12
+*.pem

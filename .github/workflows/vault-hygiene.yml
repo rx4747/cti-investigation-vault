@@ -1,0 +1,40 @@
+name: Vault hygiene
+
+on:
+  pull_request:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Check out vault
+        uses: actions/checkout@v6
+
+      - name: Reject personal Obsidian state
+        run: |
+          if find . -type d -name .obsidian -print -quit | grep -q .; then
+            echo "The template must not contain an .obsidian directory." >&2
+            exit 1
+          fi
+
+      - name: Reject generated exports
+        run: |
+          unexpected="$(find Exports -type f ! -name README.md -print -quit)"
+          if [[ -n "${unexpected}" ]]; then
+            echo "Generated exports do not belong in the template: ${unexpected}" >&2
+            exit 1
+          fi
+
+      - name: Reject credential files
+        run: |
+          unexpected="$(find . -type f \( -name '.env' -o -name '.env.*' -o -name '*.key' -o -name '*.p12' -o -name '*.pem' \) -print -quit)"
+          if [[ -n "${unexpected}" ]]; then
+            echo "Credential file found: ${unexpected}" >&2
+            exit 1
+          fi
