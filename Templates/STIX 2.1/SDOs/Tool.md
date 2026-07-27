@@ -26,6 +26,7 @@ extensions: {}
 aliases: []
 tool_types: []
 name: "{{title}}"
+description:
 tool_version:
 kill_chain_phases: []
 # kill_chain_phases nested fields:
@@ -42,7 +43,6 @@ kill_chain_phases: []
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 

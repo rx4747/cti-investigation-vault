@@ -23,6 +23,7 @@ granular_markings: []
 #   lang:
 #   marking_ref:
 extensions: {}
+description:
 name: "{{title}}"
 latitude:
 longitude:
@@ -44,7 +45,6 @@ postal_code:
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 

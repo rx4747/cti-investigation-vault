@@ -10,7 +10,7 @@ granular_markings: []
 #   marking_ref:
 defanged:
 extensions: {}
-value: example.test
+value:
 resolves_to_refs: []
 ---
 

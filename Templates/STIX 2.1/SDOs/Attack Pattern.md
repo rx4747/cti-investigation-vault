@@ -25,6 +25,7 @@ granular_markings: []
 extensions: {}
 aliases: []
 name: "{{title}}"
+description:
 kill_chain_phases: []
 # kill_chain_phases nested fields:
 #   kill_chain_name:
@@ -40,7 +41,6 @@ kill_chain_phases: []
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 

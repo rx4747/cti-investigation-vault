@@ -24,6 +24,7 @@ granular_markings: []
 #   marking_ref:
 extensions: {}
 name: "{{title}}"
+description:
 schema:
 version:
 extension_types: []
@@ -39,7 +40,6 @@ extension_properties: []
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 

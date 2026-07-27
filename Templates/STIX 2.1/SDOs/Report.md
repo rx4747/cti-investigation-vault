@@ -25,6 +25,7 @@ granular_markings: []
 extensions: {}
 report_types: []
 name: "{{title}}"
+description:
 published:
 object_refs: []
 ---
@@ -38,7 +39,6 @@ object_refs: []
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 

@@ -25,9 +25,10 @@ granular_markings: []
 extensions: {}
 indicator_types: []
 name: "{{title}}"
+description:
 pattern: "[ipv4-addr:value = '203.0.113.10']"
 pattern_type: stix
-pattern_version: "2.1"
+pattern_version:
 valid_from:
 valid_until:
 kill_chain_phases: []
@@ -45,7 +46,6 @@ kill_chain_phases: []
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 

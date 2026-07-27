@@ -24,6 +24,7 @@ granular_markings: []
 #   marking_ref:
 extensions: {}
 abstract:
+content:
 authors: []
 object_refs: []
 ---
@@ -37,7 +38,6 @@ object_refs: []
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Content
-
 
 ## Relationships
 

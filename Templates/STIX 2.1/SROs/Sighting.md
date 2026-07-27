@@ -23,6 +23,7 @@ granular_markings: []
 #   lang:
 #   marking_ref:
 extensions: {}
+description:
 first_seen:
 last_seen:
 count:
@@ -41,7 +42,6 @@ summary:
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 

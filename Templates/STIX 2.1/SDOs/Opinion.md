@@ -23,6 +23,7 @@ granular_markings: []
 #   lang:
 #   marking_ref:
 extensions: {}
+explanation:
 authors: []
 object_refs: []
 opinion:
@@ -37,7 +38,6 @@ opinion:
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Explanation
-
 
 ## Relationships
 
