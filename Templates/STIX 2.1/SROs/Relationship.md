@@ -24,6 +24,7 @@ granular_markings: []
 #   marking_ref:
 extensions: {}
 relationship_type: related-to
+description:
 source_ref:
 target_ref:
 start_time:
@@ -39,7 +40,6 @@ stop_time:
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 

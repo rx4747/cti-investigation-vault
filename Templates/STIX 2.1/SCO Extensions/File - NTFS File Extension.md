@@ -14,9 +14,9 @@ extensions:
     sid:
     alternate_data_streams: []
     # alternate_data_streams nested fields:
-#       name:
-#       hashes: {}
-#       size:
+    #   name:
+    #   hashes: {}
+    #   size:
 hashes: {}
 size:
 name: "{{title}}"

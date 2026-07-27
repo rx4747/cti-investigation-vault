@@ -25,7 +25,8 @@ granular_markings: []
 extensions: {}
 roles: []
 name: "{{title}}"
-identity_class: organization
+description:
+identity_class:
 sectors: []
 contact_information:
 ---
@@ -39,7 +40,6 @@ contact_information:
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 

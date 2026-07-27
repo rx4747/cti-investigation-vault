@@ -31,7 +31,7 @@ extensions: {}
 # {{title}}
 
 > [!info] Marking Definition
-> STIX 2.1 Errata 01 §7.2.1. Required properties: none beyond common properties.
+> STIX 2.1 Errata 01 §7.2.1. Required properties: `definition_type`, `definition`, `id`, `type`, `spec_version`, `created`.
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Relationships

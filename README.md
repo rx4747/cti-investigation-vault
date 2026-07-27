@@ -34,8 +34,9 @@ open your own copy, and Git ignores them from that point on.
 
 The vault works as plain Markdown on its own. Install
 [CTI STIX Workbench](https://github.com/rx4747/cti-stix-workbench) when you want
-schema-aware property editing, graph validation, stable identifiers, and STIX
-Bundle export.
+schema-aware object creation and property editing, graph validation, stable
+identifiers, and STIX Bundle export from a note graph, Canvas, folder, or the
+whole vault.
 
 ## What is included
 
@@ -51,6 +52,16 @@ Bundle export.
 | `Templates/CTI Workflows/` | Eight practical analyst workflow templates. |
 | `Templates/STIX 2.1/` | Templates for all 42 standalone STIX object types and 12 predefined SCO extensions. |
 | `Exports/` | Local Bundle output; generated JSON is ignored. |
+
+## Template integrity
+
+The 54 files under `Templates/STIX 2.1/` are generated from the versioned STIX
+catalog in the plugin repository. [`.cti-template-manifest.json`](.cti-template-manifest.json)
+records the expected SHA-256 digest of every generated template.
+
+Template refreshes arrive as reviewable pull requests that can change only the
+STIX template tree and this manifest. The synchronization never includes an
+`.obsidian` directory, local settings, investigation notes, or exports.
 
 ## A sensible workflow
 

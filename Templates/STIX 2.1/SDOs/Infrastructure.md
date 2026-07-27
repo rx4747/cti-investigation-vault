@@ -24,6 +24,7 @@ granular_markings: []
 #   marking_ref:
 extensions: {}
 name: "{{title}}"
+description:
 infrastructure_types: []
 aliases: []
 kill_chain_phases: []
@@ -43,7 +44,6 @@ last_seen:
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 

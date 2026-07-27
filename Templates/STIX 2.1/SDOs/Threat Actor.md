@@ -25,6 +25,7 @@ granular_markings: []
 extensions: {}
 threat_actor_types: []
 name: "{{title}}"
+description:
 aliases: []
 roles: []
 goals: []
@@ -46,7 +47,6 @@ personal_motivations: []
 > Reference fields accept wiki links to typed STIX notes and export as their `stix_id` values.
 
 ## Summary
-
 
 ## Relationships
 
