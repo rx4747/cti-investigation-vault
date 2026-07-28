@@ -49,6 +49,22 @@ jobs:
           test "$(find "${generated_root}" -type f -name '*.md' | wc -l | tr -d ' ')" = "77"
           test "$(find "${generated_root}" -type f | wc -l | tr -d ' ')" = "78"
 
+          canvas_file="$(jq -r '.canvas.file' "${manifest}")"
+          canvas_path="${example_root}/${canvas_file}"
+          canvas_digest="$(jq -r '.canvas.sha256' "${manifest}")"
+          echo "${canvas_digest}  ${canvas_path}" | sha256sum --check --strict
+          test "$(jq '.nodes | length' "${canvas_path}")" = "$(jq '.canvas.node_count' "${manifest}")"
+          test "$(jq '.edges | length' "${canvas_path}")" = "$(jq '.canvas.edge_count' "${manifest}")"
+          test "$(jq '[.nodes[] | select(.type == "file")] | length' "${canvas_path}")" = "46"
+
+          while IFS= read -r linked_file; do
+            test -f "${linked_file}"
+          done < <(jq -r '.nodes[] | select(.type == "file") | .file' "${canvas_path}")
+
+          while IFS= read -r relationship_note; do
+            test -f "${relationship_note}"
+          done < <(jq -r '.edges[].ctiStixRelationshipNote' "${canvas_path}")
+
           while IFS=$'\t' read -r relative_path expected_digest; do
             echo "${expected_digest}  ${generated_root}/${relative_path}"
           done < <(jq -r '.files | to_entries[] | [.key, .value] | @tsv' "${manifest}") \

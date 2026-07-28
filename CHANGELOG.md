@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+## Released
+
+## 1.5.1 — 2026-07-28
+
+### Added
+
+- Added a generated OASIS APT1 investigation Canvas with 46 visible object
+  notes and 30 labeled STIX relationship edges.
+
+### Changed
+
+- Updated the README, Home note, and Canvas guide for Workbench 1.5.1 folder
+  validation and Canvas generation workflows.
+
 ## 1.5.0 — 2026-07-28
 
 ### Added
