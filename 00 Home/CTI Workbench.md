@@ -10,9 +10,12 @@ visual context, and finished reporting in one local workspace.
 ## First run: official OASIS APT1 Bundle
 
 1. Install and enable [CTI STIX Workbench](https://github.com/rx4747/cti-stix-workbench).
-2. Open `Examples/OASIS APT1/apt1.json`.
-3. Run **Import STIX Bundle as notes** and confirm the 76-object preview.
-4. Open the generated `Import Overview.md` and run **Open in STIX viewer**.
+2. Open [[Examples/OASIS APT1/Generated Notes/Import Overview|APT1 Import Overview]]
+   to browse the 76 linked objects already included in this vault.
+3. Open `Examples/OASIS APT1/apt1.json` and run **Open in STIX viewer** to
+   inspect the canonical Bundle.
+4. To make an editable copy, run **Import STIX Bundle as notes**, choose a
+   destination, and confirm the 76-object preview.
 5. Inspect APT1, its indicators, malware, tools, attack patterns, Report, and
    30 authored Relationships.
 6. Run **Validate current folder as STIX**, then **Export current folder as
@@ -53,7 +56,8 @@ you are authorized to represent; otherwise create a new object with a new ID.
 - [[05 Sources/README|Sources]]
 - [[Canvases/README|Canvases]]
 - [[Templates/README|Templates]]
-- `Examples/OASIS APT1/` — attributed official example Bundle.
+- [[Examples/OASIS APT1/Generated Notes/Import Overview|OASIS APT1 example]] —
+  attributed official Bundle with 76 browseable generated notes.
 - `Exports/` — local generated Bundles; JSON is ignored by Git.
 
 The plugin runs entirely on the local device and supports active graph, Canvas,

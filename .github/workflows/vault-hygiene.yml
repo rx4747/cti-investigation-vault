@@ -33,9 +33,26 @@ jobs:
 
       - name: Verify the pinned OASIS APT1 example
         run: |
-          echo "2f22536e419a06c44198b5b4854e33124e76b604929a3da8bd013e0ab8676c30  Examples/OASIS APT1/apt1.json" | sha256sum --check --strict
-          test "$(jq '.objects | length' 'Examples/OASIS APT1/apt1.json')" = "76"
-          test "$(jq '[.objects[] | select(.type == "relationship")] | length' 'Examples/OASIS APT1/apt1.json')" = "30"
+          example_root="Examples/OASIS APT1"
+          generated_root="${example_root}/Generated Notes"
+          manifest="${generated_root}/.generated-manifest.json"
+          source_digest="2f22536e419a06c44198b5b4854e33124e76b604929a3da8bd013e0ab8676c30"
+
+          echo "${source_digest}  ${example_root}/apt1.json" | sha256sum --check --strict
+          test "$(jq '.objects | length' "${example_root}/apt1.json")" = "76"
+          test "$(jq '[.objects[] | select(.type == "relationship")] | length' "${example_root}/apt1.json")" = "30"
+
+          test "$(jq -r '.source_sha256' "${manifest}")" = "${source_digest}"
+          test "$(jq -r '.object_count' "${manifest}")" = "76"
+          test "$(jq -r '.relationship_count' "${manifest}")" = "30"
+          test "$(jq '.files | length' "${manifest}")" = "77"
+          test "$(find "${generated_root}" -type f -name '*.md' | wc -l | tr -d ' ')" = "77"
+          test "$(find "${generated_root}" -type f | wc -l | tr -d ' ')" = "78"
+
+          while IFS=$'\t' read -r relative_path expected_digest; do
+            echo "${expected_digest}  ${generated_root}/${relative_path}"
+          done < <(jq -r '.files | to_entries[] | [.key, .value] | @tsv' "${manifest}") \
+            | sha256sum --check --strict
 
       - name: Reject credential files
         run: |

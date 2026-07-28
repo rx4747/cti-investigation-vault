@@ -27,10 +27,13 @@ creates local settings when you open your copy, and Git ignores them.
 1. Create your own copy with **Use this template** or **Download ZIP**.
 2. Open that directory as an Obsidian vault.
 3. Install and enable [CTI STIX Workbench](https://github.com/rx4747/cti-stix-workbench).
-4. Open `Examples/OASIS APT1/apt1.json`.
-5. Run **Import STIX Bundle as notes** and review the 76-object preview.
-6. Open the generated `Import Overview.md`, inspect the graph in the STIX
-   viewer, then validate and export the imported folder.
+4. Open `Examples/OASIS APT1/Generated Notes/Import Overview.md` to browse all
+   76 linked objects immediately.
+5. Open `Examples/OASIS APT1/apt1.json`, then run **Open in STIX viewer** to
+   inspect the canonical Bundle without importing it.
+6. When you want an editable copy, run **Import STIX Bundle as notes**, choose a
+   destination, and review the 76-object preview before confirming.
+7. Validate and export the imported folder to verify the semantic round trip.
 
 The source Bundle includes APT1, related actors and identities, indicators,
 malware, tools, attack patterns, one Report, and 30 explicit Relationships. It
@@ -49,7 +52,7 @@ public OASIS validation example, not project-authored intelligence; its BSD
 | `04 Reports/` | Review-ready and finished intelligence products. |
 | `05 Sources/` | Evidence, provenance, reports, feeds, and collection notes. |
 | `Canvases/` | Visual investigation boards using Obsidian Canvas. |
-| `Examples/OASIS APT1/` | Official 76-object OASIS STIX 2.1 example and license. |
+| `Examples/OASIS APT1/` | Official OASIS Bundle, license, and 76 generated browseable object notes. |
 | `Templates/CTI Workflows/` | Eight practical analyst workflow templates. |
 | `Templates/STIX 2.1/` | All 42 standalone object types and 12 predefined SCO extensions. |
 | `Exports/` | Local Bundle output; generated JSON is ignored. |
@@ -79,7 +82,8 @@ The 54 files under `Templates/STIX 2.1/` are generated from the pinned catalog
 in the plugin repository. [`.cti-template-manifest.json`](.cti-template-manifest.json)
 records the SHA-256 digest of every generated template. Updates arrive as
 reviewable pull requests limited to the template tree, manifest, and attributed
-APT1 example.
+APT1 example. The APT1 generated-note snapshot has its own checksum manifest so
+CI can prove that every committed note still matches the pinned source Bundle.
 
 ## Keep real work private
 
