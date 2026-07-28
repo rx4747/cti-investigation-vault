@@ -10,13 +10,10 @@ modified:
 revoked:
 confidence: 50
 lang: en
-object_marking_refs: []
 abstract: "Capture usefulness, timeliness, decision impact, unmet needs, corrections, and follow-up actions from intelligence consumers."
-authors: []
-object_refs: []
-external_references: []
-granular_markings: []
-extensions: {}
+# Required Note property: uncomment and add at least one typed STIX note.
+# object_refs:
+#   - "[[Typed STIX object]]"
 ---
 
 # {{title}}

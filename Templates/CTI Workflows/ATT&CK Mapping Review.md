@@ -10,13 +10,10 @@ modified:
 revoked:
 confidence: 50
 lang: en
-object_marking_refs: []
 abstract: "Review evidence for ATT&CK tactic and technique mappings, their scope, version, confidence, and defensive relevance."
-authors: []
-object_refs: []
-external_references: []
-granular_markings: []
-extensions: {}
+# Required Note property: uncomment and add at least one typed STIX note.
+# object_refs:
+#   - "[[Typed STIX object]]"
 ---
 
 # {{title}}
