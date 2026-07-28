@@ -61,3 +61,18 @@ jobs:
             echo "Credential file found: ${unexpected}" >&2
             exit 1
           fi
+
+      - name: Verify the analyst workflow library
+        run: |
+          manifest=".cti-workflow-manifest.json"
+          version="$(tr -d '[:space:]' < VERSION)"
+
+          test "$(jq -r '.schemaVersion' "${manifest}")" = "1"
+          test "$(jq -r '.libraryVersion' "${manifest}")" = "${version}"
+          test "$(jq -r '.workflowCount' "${manifest}")" = "15"
+          test "$(jq '.files | length' "${manifest}")" = "15"
+
+          while IFS=$'\t' read -r relative_path expected_digest; do
+            echo "${expected_digest}  ${relative_path}"
+          done < <(jq -r '.files | to_entries[] | [.key, .value] | @tsv' "${manifest}") \
+            | sha256sum --check --strict

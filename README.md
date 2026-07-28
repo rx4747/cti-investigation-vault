@@ -7,6 +7,7 @@
 [![Obsidian](https://img.shields.io/badge/Obsidian-vault-7c3aed)](https://obsidian.md)
 [![Template](https://img.shields.io/badge/GitHub-template-238636)](https://github.com/rx4747/cti-investigation-vault/generate)
 [![Plugin](https://img.shields.io/github/v/release/rx4747/cti-stix-workbench?label=workbench)](https://github.com/rx4747/cti-stix-workbench/releases/latest)
+[![Vault workflows](https://img.shields.io/badge/workflows-1.5.0-2563eb)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE)
 
 [Use this template](https://github.com/rx4747/cti-investigation-vault/generate) · [Download ZIP](https://github.com/rx4747/cti-investigation-vault/archive/refs/heads/main.zip) · [Install the plugin](https://github.com/rx4747/cti-stix-workbench) · [Sponsor](https://github.com/sponsors/rx4747)
@@ -53,7 +54,7 @@ public OASIS validation example, not project-authored intelligence; its BSD
 | `05 Sources/` | Evidence, provenance, reports, feeds, and collection notes. |
 | `Canvases/` | Visual investigation boards using Obsidian Canvas. |
 | `Examples/OASIS APT1/` | Official OASIS Bundle, license, and 76 generated browseable object notes. |
-| `Templates/CTI Workflows/` | Eight practical analyst workflow templates. |
+| `Templates/CTI Workflows/` | 23 practical templates, including the versioned 15-workflow analyst lifecycle library. |
 | `Templates/STIX 2.1/` | All 42 standalone object types and 12 predefined SCO extensions. |
 | `Exports/` | Local Bundle output; generated JSON is ignored. |
 
@@ -84,6 +85,11 @@ records the SHA-256 digest of every generated template. Updates arrive as
 reviewable pull requests limited to the template tree, manifest, and attributed
 APT1 example. The APT1 generated-note snapshot has its own checksum manifest so
 CI can prove that every committed note still matches the pinned source Bundle.
+
+The 15 templates introduced across workflow library versions 1.3.0 through
+1.5.0 are also generated from the plugin's canonical catalog.
+[`.cti-workflow-manifest.json`](.cti-workflow-manifest.json) records their
+individual SHA-256 digests and must agree with [`VERSION`](VERSION).
 
 ## Keep real work private
 
