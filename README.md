@@ -2,105 +2,97 @@
 
 # CTI Investigation Vault
 
-**A clean Obsidian starter vault for structured cyber threat intelligence work.**
+**A clean Obsidian vault for structured threat-intelligence investigations and STIX 2.1 work.**
 
 [![Obsidian](https://img.shields.io/badge/Obsidian-vault-7c3aed)](https://obsidian.md)
 [![Template](https://img.shields.io/badge/GitHub-template-238636)](https://github.com/rx4747/cti-investigation-vault/generate)
+[![Plugin](https://img.shields.io/github/v/release/rx4747/cti-stix-workbench?label=workbench)](https://github.com/rx4747/cti-stix-workbench/releases/latest)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE)
 
-[Use this template](https://github.com/rx4747/cti-investigation-vault/generate) · [Download ZIP](https://github.com/rx4747/cti-investigation-vault/archive/refs/heads/main.zip) · [Get the plugin](https://github.com/rx4747/cti-stix-workbench/releases/latest) · [Sponsor](https://github.com/sponsors/rx4747)
+[Use this template](https://github.com/rx4747/cti-investigation-vault/generate) · [Download ZIP](https://github.com/rx4747/cti-investigation-vault/archive/refs/heads/main.zip) · [Install the plugin](https://github.com/rx4747/cti-stix-workbench) · [Sponsor](https://github.com/sponsors/rx4747)
 
 </div>
 
-This repository is the vault: Markdown notes, Canvas files, analyst workflows,
-and a complete set of STIX 2.1 note templates. There is no build step and no
-plugin code hidden inside it.
+This repository is an actual vault, not an application scaffold. It contains
+analyst workflow notes, Obsidian Canvas space, all standard STIX 2.1 note
+templates, and the official OASIS APT1 threat-report Bundle as a realistic
+worked example.
 
-It is deliberately clean. The repository contains no `.obsidian` directory,
-installed plugins, personal settings, generated Bundles, credentials, or real
-operational intelligence. Obsidian creates its local settings when you first
-open your own copy, and Git ignores them from that point on.
+No `.obsidian` directory, plugin installation, personal settings, generated
+exports, credentials, or operational intelligence is committed. Obsidian
+creates local settings when you open your copy, and Git ignores them.
 
-## Start in two minutes
+## Start with the APT1 report
 
-1. Select [**Use this template**](https://github.com/rx4747/cti-investigation-vault/generate)
-   or [download the ZIP](https://github.com/rx4747/cti-investigation-vault/archive/refs/heads/main.zip).
-2. Open the copied folder as a vault in Obsidian.
-3. Open `00 Home/CTI Workbench.md`.
-4. Enable Obsidian's core **Templates** plugin and set its template folder to
-   `Templates`.
-5. Open `02 Investigations/Example Investigation.md` to explore the fictional
-   example, its linked STIX objects, and the starter Canvas.
+1. Create your own copy with **Use this template** or **Download ZIP**.
+2. Open that directory as an Obsidian vault.
+3. Install and enable [CTI STIX Workbench](https://github.com/rx4747/cti-stix-workbench).
+4. Open `Examples/OASIS APT1/apt1.json`.
+5. Run **Import STIX Bundle as notes** and review the 76-object preview.
+6. Open the generated `Import Overview.md`, inspect the graph in the STIX
+   viewer, then validate and export the imported folder.
 
-The vault works as plain Markdown on its own. Install
-[CTI STIX Workbench](https://github.com/rx4747/cti-stix-workbench) when you want
-schema-aware object creation and property editing, graph validation, stable
-identifiers, and STIX Bundle export from a note graph, Canvas, folder, or the
-whole vault.
+The source Bundle includes APT1, related actors and identities, indicators,
+malware, tools, attack patterns, one Report, and 30 explicit Relationships. It
+also demonstrates nested kill-chain phases and external references. It is the
+public OASIS validation example, not project-authored intelligence; its BSD
+3-Clause attribution is included beside the JSON file.
 
 ## What is included
 
 | Area | Purpose |
 | --- | --- |
-| `00 Home/` | A simple starting point and map of the vault. |
+| `00 Home/` | Vault map and current plugin workflow. |
 | `01 Intelligence Requirements/` | Questions, priorities, and collection direction. |
 | `02 Investigations/` | Working cases, hypotheses, timelines, gaps, and next actions. |
-| `03 STIX Objects/` | Reusable domain objects, relationships, observables, and extensions. |
+| `03 STIX Objects/` | Reusable domain objects, relationships, observables, markings, and extensions. |
 | `04 Reports/` | Review-ready and finished intelligence products. |
-| `05 Sources/` | Evidence, provenance, feeds, reports, and collection notes. |
+| `05 Sources/` | Evidence, provenance, reports, feeds, and collection notes. |
 | `Canvases/` | Visual investigation boards using Obsidian Canvas. |
+| `Examples/OASIS APT1/` | Official 76-object OASIS STIX 2.1 example and license. |
 | `Templates/CTI Workflows/` | Eight practical analyst workflow templates. |
-| `Templates/STIX 2.1/` | Templates for all 42 standalone STIX object types and 12 predefined SCO extensions. |
+| `Templates/STIX 2.1/` | All 42 standalone object types and 12 predefined SCO extensions. |
 | `Exports/` | Local Bundle output; generated JSON is ignored. |
+
+## Work in plain Markdown
+
+The vault remains useful without the plugin. Write the intelligence question,
+track sources and judgments, keep reusable STIX concepts in separate notes, and
+connect context with ordinary `[[wiki links]]`.
+
+The plugin adds schema-aware creation and editing, local Bundle import, graph
+validation, visualization, object versioning, revocation, and export from an
+active graph, Canvas, folder, or the whole vault. Exportable relationships are
+always explicit:
+
+```markdown
+- stix:uses [[Target note]]
+```
+
+Ordinary links are contextual and are never silently converted into STIX
+Relationships. Directed Canvas edges follow the same `stix:<relationship-type>`
+rule.
 
 ## Template integrity
 
-The 54 files under `Templates/STIX 2.1/` are generated from the versioned STIX
-catalog in the plugin repository. [`.cti-template-manifest.json`](.cti-template-manifest.json)
-records the expected SHA-256 digest of every generated template.
+The 54 files under `Templates/STIX 2.1/` are generated from the pinned catalog
+in the plugin repository. [`.cti-template-manifest.json`](.cti-template-manifest.json)
+records the SHA-256 digest of every generated template. Updates arrive as
+reviewable pull requests limited to the template tree, manifest, and attributed
+APT1 example.
 
-Template refreshes arrive as reviewable pull requests that can change only the
-STIX template tree and this manifest. The synchronization never includes an
-`.obsidian` directory, local settings, investigation notes, or exports.
+## Keep real work private
 
-## A sensible workflow
+The public APT1 sample contains historical threat-intelligence data. Keep your
+own operational vault private and apply its handling markings. Never commit
+credentials, customer information, restricted reporting, personal data,
+malware samples, or exploit payloads to a public copy.
 
-1. Write the intelligence question before collecting data.
-2. Open one investigation note and record scope, hypotheses, confidence, and gaps.
-3. Keep reusable actors, malware, indicators, and observables as separate notes.
-4. Link evidence and entities normally so the vault remains easy to browse.
-5. Make exportable STIX relationships explicit:
+## Support and license
 
-   ```markdown
-   - stix:uses [[Target note]]
-   ```
+Issues and focused pull requests are welcome. If the vault saves setup time,
+you can support maintenance through [GitHub Sponsors](https://github.com/sponsors/rx4747).
 
-6. Review the connected graph, validate it with the plugin, and export only
-   when the evidence and assessment are ready.
-
-Ordinary `[[wiki links]]` are contextual. A link becomes a STIX Relationship
-only when it uses the explicit `stix:<relationship-type>` form. Canvas edges
-follow the same rule: they must connect file nodes, be directed, and carry an
-explicit STIX relationship label.
-
-## Safe by default
-
-The included Frost Lantern investigation is entirely fictional. It uses the
-reserved `.invalid` domain and TEST-NET addresses, so it cannot be confused
-with live infrastructure.
-
-Keep real investigation vaults private. Never commit credentials, customer
-information, restricted reporting, malware samples, exploit payloads, or
-personal data to a public copy of this template.
-
-## Support the project
-
-If the vault saves setup time, you can support continued maintenance through
-[GitHub Sponsors](https://github.com/sponsors/rx4747). Suggestions and focused
-improvements to the templates are welcome through issues and pull requests.
-
-## License
-
-Vault notes, templates, and Canvases are licensed under the
-[Creative Commons Attribution 4.0 International license](LICENSE). The plugin
-is a separate Apache-2.0 project.
+Vault-authored notes, templates, and Canvases use
+[CC BY 4.0](LICENSE). The APT1 example retains the OASIS BSD 3-Clause license.
+The plugin is a separate Apache-2.0 project.

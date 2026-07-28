@@ -1,8 +1,12 @@
 # STIX Objects
 
-Store one reusable note per STIX 2.1 object: threat actor, campaign, malware, indicator, infrastructure, observable, vulnerability, relationship, and the remaining supported types.
+Store one reusable note per STIX 2.1 object. The template catalog covers all 19
+Domain Objects, both Relationship Objects, all 18 Cyber-observable Objects, and
+all three Meta Objects.
 
-These notes will provide the machine-readable properties and explicit relationships consumed by the exporter. Ordinary wiki links still appear in Graph view but do not automatically become STIX relationships.
+Structured frontmatter provides machine-readable properties. Ordinary wiki
+links remain navigation and graph context; only explicit relationship fields,
+Relationship notes, or `stix:` declarations become STIX relationships.
 
 ## Object families
 

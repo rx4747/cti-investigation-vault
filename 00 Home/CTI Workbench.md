@@ -1,52 +1,61 @@
-
 # CTI Workbench
 
-This vault is a local-first workspace for collecting sources, running investigations, linking threat-intelligence objects, building Obsidian Canvases, and eventually exporting the connected knowledge as STIX 2.1.
+This vault keeps intelligence requirements, sources, analysis, STIX objects,
+visual context, and finished reporting in one local workspace.
 
-> [!warning] Use fictional or sanitized data in public copies of this vault.
-> Do not commit customer information, credentials, malware samples, personal data, or restricted intelligence.
+> [!warning] Keep operational vaults private.
+> Do not commit credentials, customer information, restricted intelligence,
+> malware samples, exploit payloads, or personal data.
 
-## Start here
+## First run: official OASIS APT1 Bundle
 
-1. Write the question you need to answer in [[01 Intelligence Requirements/README|Intelligence Requirements]].
-2. Open a working case in [[02 Investigations/README|Investigations]].
-3. Create reusable entities and observables under [[03 STIX Objects/README|STIX Objects]].
-4. Record evidence and provenance in [[05 Sources/README|Sources]].
-5. Connect the notes visually in [[Canvases/README|Canvases]].
-6. Publish the assessment in [[04 Reports/README|Reports]].
+1. Install and enable [CTI STIX Workbench](https://github.com/rx4747/cti-stix-workbench).
+2. Open `Examples/OASIS APT1/apt1.json`.
+3. Run **Import STIX Bundle as notes** and confirm the 76-object preview.
+4. Open the generated `Import Overview.md` and run **Open in STIX viewer**.
+5. Inspect APT1, its indicators, malware, tools, attack patterns, Report, and
+   30 authored Relationships.
+6. Run **Validate current folder as STIX**, then **Export current folder as
+   STIX** and review the JSON before sharing it.
+
+The imported notes preserve object IDs, nested properties, external references,
+and explicit Relationships. `created_by_ref` is optional in STIX 2.1, so the
+example is valid without it.
+
+## Build your own investigation
+
+1. Define the question in [[01 Intelligence Requirements/README|Intelligence Requirements]].
+2. Open a case under [[02 Investigations/README|Investigations]].
+3. Record provenance in [[05 Sources/README|Sources]].
+4. Create reusable entities under [[03 STIX Objects/README|STIX Objects]].
+5. Explore context in [[Canvases/README|Canvases]].
+6. Prepare the assessment in [[04 Reports/README|Reports]].
+
+Use **Create STIX object** and **Edit STIX properties** for structured content.
+Normal wiki links remain navigation. Declare an exportable relationship only
+when you intend one, for example `- stix:uses [[Target note]]`.
+
+Saving a changed versioned object advances `modified` while preserving its
+identity and creation metadata. Only version or revoke objects whose creator
+you are authorized to represent; otherwise create a new object with a new ID.
 
 ## Vault map
 
-- [[01 Intelligence Requirements/README|Intelligence Requirements]] — questions and priorities that guide collection.
-- [[02 Investigations/README|Investigations]] — active analytic workspaces and case timelines.
-- [[03 STIX Objects/README|STIX Objects]] — one reusable note per actor, malware family, indicator, observable, or other STIX object.
+- [[01 Intelligence Requirements/README|Intelligence Requirements]]
+- [[02 Investigations/README|Investigations]]
+- [[03 STIX Objects/README|STIX Objects]]
   - [[03 STIX Objects/SDOs/README|Domain Objects]]
   - [[03 STIX Objects/SROs/README|Relationship Objects]]
   - [[03 STIX Objects/SCOs/README|Cyber-observable Objects]]
   - [[03 STIX Objects/Meta Objects/README|Meta Objects]]
   - [[03 STIX Objects/Extensions/README|Extensions]]
-- [[04 Reports/README|Reports]] — finished or review-ready intelligence products.
-- [[05 Sources/README|Sources]] — provenance, evidence, reports, feeds, and collection notes.
-- [[Canvases/README|Canvases]] — visual boards made with Obsidian Canvas.
-- [[Templates/README|Templates]] — workflow and STIX note blueprints used through Obsidian's core Templates plugin.
-- `Exports/` — generated STIX 2.1 Bundles; generated JSON files are not committed.
+- [[04 Reports/README|Reports]]
+- [[05 Sources/README|Sources]]
+- [[Canvases/README|Canvases]]
+- [[Templates/README|Templates]]
+- `Examples/OASIS APT1/` — attributed official example Bundle.
+- `Exports/` — local generated Bundles; JSON is ignored by Git.
 
-## Work with the plugin
-
-CTI STIX Workbench 1.0 covers all 42 standalone STIX 2.1 object types and the
-12 predefined SCO extensions. Its schemas, pattern parser, validation, and
-Bundle export run locally without uploading vault content.
-
-1. Run **Create STIX object** and choose an object type.
-2. Run **Edit STIX properties** to complete its structured fields.
-3. Connect context with normal wiki links and declare exportable relationships
-   with entries such as `- stix:uses [[Target note]]`.
-4. Run **Validate active STIX graph** before **Export active STIX graph**.
-
-The plugin also validates and exports a directed STIX Canvas, the current
-folder, or the whole vault. Whole-vault export requires confirmation, skips
-untyped notes, shows progress, and can be cancelled before it writes a Bundle.
-
-Open [[02 Investigations/Example Investigation|Example Investigation]] for a
-fictional walkthrough, then export it twice to confirm that object identities
-remain stable.
+The plugin runs entirely on the local device and supports active graph, Canvas,
+folder, and whole-vault validation and export. Whole-vault operations require
+confirmation and can be cancelled before a Bundle is written.

@@ -1,12 +1,14 @@
 # Canvases
 
-Use Obsidian Canvas to arrange existing investigation, source, report, and STIX object notes visually.
+Use Obsidian Canvas to arrange investigation, source, report, and STIX object
+notes visually.
 
-Canvas arrows are visual aids unless both endpoints are STIX file nodes and the
-directed edge has an explicit `stix:<relationship-type>` label. The active-note
-alpha exporter reads equivalent typed Markdown relationship lists; Canvas scope
-export follows in its own milestone.
+A Canvas arrow is contextual unless both endpoints are typed STIX file nodes,
+the edge is directed, and its label uses `stix:<relationship-type>`. The plugin
+can validate, visualize, and export an active Canvas with those exact rules.
 
-Open [[Example Investigation.canvas]] to inspect the fictional alpha layout.
+The OASIS APT1 example starts as a Bundle rather than a committed Canvas. Import
+it, open the generated notes in the STIX viewer, and create your own Canvas only
+for the part of the 76-object graph relevant to the question you are analyzing.
 
 Return to [[00 Home/CTI Workbench|CTI Workbench]].
