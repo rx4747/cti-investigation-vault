@@ -10,7 +10,7 @@
 [![Vault workflows](https://img.shields.io/badge/workflows-1.5.0-2563eb)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE)
 
-[Use this template](https://github.com/rx4747/cti-investigation-vault/generate) · [Download ZIP](https://github.com/rx4747/cti-investigation-vault/archive/refs/heads/main.zip) · [Install the plugin](https://github.com/rx4747/cti-stix-workbench) · [Sponsor](https://github.com/sponsors/rx4747)
+[Use this template](https://github.com/rx4747/cti-investigation-vault/generate) · [Download ZIP](https://github.com/rx4747/cti-investigation-vault/archive/refs/heads/main.zip) · [Install the plugin](https://community.obsidian.md/plugins/cti-stix-workbench) · [Sponsor](https://github.com/sponsors/rx4747)
 
 </div>
 
@@ -27,7 +27,7 @@ creates local settings when you open your copy, and Git ignores them.
 
 1. Create your own copy with **Use this template** or **Download ZIP**.
 2. Open that directory as an Obsidian vault.
-3. Install and enable [CTI STIX Workbench](https://github.com/rx4747/cti-stix-workbench).
+3. Install and enable [CTI STIX Workbench](https://community.obsidian.md/plugins/cti-stix-workbench).
 4. Open `Examples/OASIS APT1/Generated Notes/Import Overview.md` to browse all
    76 linked objects immediately.
 5. Open `Examples/OASIS APT1/apt1.json`, then run **Open in STIX viewer** to
@@ -52,7 +52,7 @@ public OASIS validation example, not project-authored intelligence; its BSD
 | `03 STIX Objects/` | Reusable domain objects, relationships, observables, markings, and extensions. |
 | `04 Reports/` | Review-ready and finished intelligence products. |
 | `05 Sources/` | Evidence, provenance, reports, feeds, and collection notes. |
-| `Canvases/` | Visual investigation boards using Obsidian Canvas. |
+| `Canvases/` | Workspace for visual investigation boards you create with Obsidian Canvas. |
 | `Examples/OASIS APT1/` | Official OASIS Bundle, license, and 76 generated browseable object notes. |
 | `Templates/CTI Workflows/` | 23 practical templates, including the versioned 15-workflow analyst lifecycle library. |
 | `Templates/STIX 2.1/` | All 42 standalone object types and 12 predefined SCO extensions. |
@@ -76,6 +76,12 @@ always explicit:
 Ordinary links are contextual and are never silently converted into STIX
 Relationships. Directed Canvas edges follow the same `stix:<relationship-type>`
 rule.
+
+Bundle import creates typed Markdown notes and an import overview; it does not
+generate or arrange a Canvas. Create a Canvas in Obsidian, add the notes you
+want as file nodes, and use typed directed edges when a connection should
+become an exported STIX Relationship. Rearranging the Workbench viewer does not
+modify or create Canvas files.
 
 ## Template integrity
 
