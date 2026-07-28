@@ -1,0 +1,690 @@
+{
+  "nodes": [
+    {
+      "id": "node-7dfd5e35",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Completing the Mission - 0781fe704c94.md",
+      "x": 6386,
+      "y": 5569,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-a529f7a9",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Lateral Movement - 0bea2358c244.md",
+      "x": 11510,
+      "y": 5569,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-82e76767",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Establishing a Foothold - 1e2c4237d469.md",
+      "x": 13239,
+      "y": 1548,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-cc559c18",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Initial Compromise - 3098c57bd623.md",
+      "x": 13382,
+      "y": 5569,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-59cd28da",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Internal Reconnaisance - 5728f45b2eca.md",
+      "x": 15254,
+      "y": 5569,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-f25d50eb",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Maintain Presence - 7151c6d07e97.md",
+      "x": 744,
+      "y": 9163,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-81868275",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Privilege Escalation - e13f3e6d4f9c.md",
+      "x": 7968,
+      "y": 1707,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-e6377191",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/dota - 0e9d20d9fb11.md",
+      "x": 9638,
+      "y": 5569,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-8bc1e751",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/JackWang - a9119a876576.md",
+      "x": 3934,
+      "y": 432,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-2be7ded0",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Wang Dong - e88ab1157768.md",
+      "x": 4657,
+      "y": 1039,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-95e194ab",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Mei Qiang - ecf1c7ded96c.md",
+      "x": 3134,
+      "y": 5569,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-f7bb5290",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/HTRAN Hop Point Accessor - 031778a4057f.md",
+      "x": 13740,
+      "y": 3091,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-65c4fe9c",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/FQDN msnhome.org - 1002c58ecbde.md",
+      "x": 4821,
+      "y": 1968,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-b9b7bfbd",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Appendix E MD5 hash '00dbb9e1c09dbdafb360f3163ba5a3de' - 1dbe6ed0c305.md",
+      "x": 2616,
+      "y": 9163,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-f0e81b24",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/HTRAN Hop Point Accessor - 2173d1085714.md",
+      "x": 12427,
+      "y": 4045,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-a71b031f",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/FQDN hugesoft.org - 3f3ff9f1bb4e.md",
+      "x": 4349,
+      "y": 2786,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-c1389587",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Appendix E MD5 hash '002325a0a67fded0381b5648d7fe9b8e' - 745e1537b4f3.md",
+      "x": 4488,
+      "y": 9163,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-c765dbcc",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/FQDN arrowservice.net - 8390fd2924ed.md",
+      "x": 3462,
+      "y": 3109,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-0f8af20a",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/HTRAN Hop Point Accessor - 8ce03314dfea.md",
+      "x": 11115,
+      "y": 3091,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-f3b84112",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Appendix E MD5 hash '001dd76872d80801692ff942308c64e6' - 8d12f44f8ac0.md",
+      "x": 6360,
+      "y": 9163,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-2a65c7a4",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Appendix F SSL Certificate for serial number '(Negative)4c-0b-1d-19-74-86-a7-66-b4-1a-bf-40-27-21-76-28' - b3b6b540d838.md",
+      "x": 8232,
+      "y": 9163,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-8949e0b8",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Appendix F SSL Certificate for serial number '0e-97-88-1c-6c-a1-37-96-42-03-bc-45-42-24-75-6c' - b3b7035ed838.md",
+      "x": 10104,
+      "y": 9163,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-b9aa899a",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/HTRAN Hop Point Accessor - da1d061b2bc9.md",
+      "x": 11616,
+      "y": 1548,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-d67563fa",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/APT1 - da1065ce972c.md",
+      "x": 2267,
+      "y": 2419,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-a3bcb42f",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/WEBC2 Backdoor - 0f01c5a3f516.md",
+      "x": 14050,
+      "y": 432,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-f3603793",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/MANITSME - 2485b8444efe.md",
+      "x": 2267,
+      "y": 1039,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-b30d272d",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/HUC Packet Transmit Tool (HTRAN) - 33159b983264.md",
+      "x": 12427,
+      "y": 2665,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-b74fa67d",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/WEBC2-UGX - c02170919d3d.md",
+      "x": 2990,
+      "y": 432,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-acb278e6",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/BANGAT - ea50ecb72cd4.md",
+      "x": 1939,
+      "y": 7639,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-ca1fd310",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/AURIGA - fb490cdb6760.md",
+      "x": 744,
+      "y": 5569,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-62154d8b",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/APT1- Exposing One of China's Cyber Espionage Units - e33ffe072f4c.md",
+      "x": 11976,
+      "y": 9163,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-277d9de5",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/SuperHard - 02e7c48f0301.md",
+      "x": 1939,
+      "y": 6259,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-e2766dd1",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Ugly Gorilla - 6d17923461fc.md",
+      "x": 3462,
+      "y": 1729,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-9ad191e9",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Unit 61398 - 946248652709.md",
+      "x": 1688,
+      "y": 3843,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-6e5f10fb",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/Communist Party of China - d5b62b58df7c.md",
+      "x": 744,
+      "y": 2208,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-8e2ac99d",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/DOTA - d84cf28393be.md",
+      "x": 9638,
+      "y": 6949,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-06adb806",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/gsecdump - 1cf6a3b8be43.md",
+      "x": 8496,
+      "y": 432,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-40b21452",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/pass-the-hash toolkit - 266b12f2aa16.md",
+      "x": 9243,
+      "y": 1179,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-f58a1f65",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/pwdumpX - 4215b0e5928e.md",
+      "x": 9243,
+      "y": 2235,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-cbb3c3df",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/lslsass - 4d82bd3e24a3.md",
+      "x": 8496,
+      "y": 2982,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-fd87ec86",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/mimikatz - 7de5dfcc6809.md",
+      "x": 7440,
+      "y": 2982,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-c8f747a8",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/MAPIGET - 806a8f834913.md",
+      "x": 7766,
+      "y": 5569,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-da731a82",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/pwdump7 - 98fd8dc16cc7.md",
+      "x": 6693,
+      "y": 2235,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-b3f8fab0",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/GETMAIL - a6dd62d09683.md",
+      "x": 5006,
+      "y": 5569,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-316a95b9",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/cachedump - ce45f721af14.md",
+      "x": 6693,
+      "y": 1179,
+      "width": 300,
+      "height": 180
+    },
+    {
+      "id": "node-ae900d91",
+      "type": "file",
+      "file": "Examples/OASIS APT1/Generated Notes/SDOs/fgdump - e9778c42bc2f.md",
+      "x": 7440,
+      "y": 432,
+      "width": 300,
+      "height": 180
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-b0f9fa4a",
+      "fromNode": "node-81868275",
+      "fromSide": "left",
+      "toSide": "right",
+      "toNode": "node-316a95b9",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 066593e149a4.md"
+    },
+    {
+      "id": "edge-999dfcd6",
+      "fromNode": "node-7dfd5e35",
+      "fromSide": "right",
+      "toSide": "left",
+      "toNode": "node-c8f747a8",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 1fbd9a8d4c14.md"
+    },
+    {
+      "id": "edge-734e5580",
+      "fromNode": "node-81868275",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toNode": "node-cbb3c3df",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 25586f60bc27.md"
+    },
+    {
+      "id": "edge-77e997ac",
+      "fromNode": "node-277d9de5",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toNode": "node-acb278e6",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 306ce398f708.md"
+    },
+    {
+      "id": "edge-22ac07c5",
+      "fromNode": "node-81868275",
+      "fromSide": "right",
+      "toSide": "left",
+      "toNode": "node-f58a1f65",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 340cb67679ff.md"
+    },
+    {
+      "id": "edge-4938c489",
+      "fromNode": "node-e2766dd1",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "toNode": "node-b74fa67d",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 35f7a2bbe4e2.md"
+    },
+    {
+      "id": "edge-0150c5a1",
+      "fromNode": "node-a71b031f",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "toNode": "node-e2766dd1",
+      "label": "stix:indicates",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 389a8dcd8663.md"
+    },
+    {
+      "id": "edge-69687b8f",
+      "fromNode": "node-f0e81b24",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "toNode": "node-b30d272d",
+      "label": "stix:indicates",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 3921b1615872.md"
+    },
+    {
+      "id": "edge-fa69f4f6",
+      "fromNode": "node-81868275",
+      "fromSide": "left",
+      "toSide": "right",
+      "toNode": "node-da731a82",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 44686fda311c.md"
+    },
+    {
+      "id": "edge-03ed6111",
+      "fromNode": "node-82e76767",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toNode": "node-b30d272d",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 61f4fd3bf581.md"
+    },
+    {
+      "id": "edge-4bd2b069",
+      "fromNode": "node-e2766dd1",
+      "fromSide": "left",
+      "toSide": "right",
+      "toNode": "node-f3603793",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 6598bf441c10.md"
+    },
+    {
+      "id": "edge-70bcefb7",
+      "fromNode": "node-81868275",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "toNode": "node-06adb806",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 6ffbec81fa01.md"
+    },
+    {
+      "id": "edge-dbf8b7c0",
+      "fromNode": "node-277d9de5",
+      "fromSide": "right",
+      "toSide": "left",
+      "toNode": "node-95e194ab",
+      "label": "stix:attributed-to",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 71e6832f17ee.md"
+    },
+    {
+      "id": "edge-1aae3728",
+      "fromNode": "node-d67563fa",
+      "fromSide": "right",
+      "toSide": "left",
+      "toNode": "node-e2766dd1",
+      "label": "stix:attributed-to",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 765815fbd993.md"
+    },
+    {
+      "id": "edge-7ab7d40b",
+      "fromNode": "node-f7bb5290",
+      "fromSide": "left",
+      "toSide": "right",
+      "toNode": "node-b30d272d",
+      "label": "stix:indicates",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 7cede760b866.md"
+    },
+    {
+      "id": "edge-bffb0266",
+      "fromNode": "node-0f8af20a",
+      "fromSide": "right",
+      "toSide": "left",
+      "toNode": "node-b30d272d",
+      "label": "stix:indicates",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 81827b058c20.md"
+    },
+    {
+      "id": "edge-685932c7",
+      "fromNode": "node-82e76767",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "toNode": "node-a3bcb42f",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 85b2a834e4b5.md"
+    },
+    {
+      "id": "edge-568c3163",
+      "fromNode": "node-d67563fa",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toNode": "node-9ad191e9",
+      "label": "stix:attributed-to",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 8668d82a1c97.md"
+    },
+    {
+      "id": "edge-9ce8c7e4",
+      "fromNode": "node-65c4fe9c",
+      "fromSide": "left",
+      "toSide": "right",
+      "toNode": "node-e2766dd1",
+      "label": "stix:indicates",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 912b31d009c5.md"
+    },
+    {
+      "id": "edge-e57e1529",
+      "fromNode": "node-7dfd5e35",
+      "fromSide": "left",
+      "toSide": "right",
+      "toNode": "node-b3f8fab0",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 9908520fb25d.md"
+    },
+    {
+      "id": "edge-3b3d0134",
+      "fromNode": "node-277d9de5",
+      "fromSide": "left",
+      "toSide": "right",
+      "toNode": "node-ca1fd310",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - 9dd881a76e9b.md"
+    },
+    {
+      "id": "edge-bd554b60",
+      "fromNode": "node-e2766dd1",
+      "fromSide": "right",
+      "toSide": "left",
+      "toNode": "node-2be7ded0",
+      "label": "stix:attributed-to",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - a20b8626a15e.md"
+    },
+    {
+      "id": "edge-ec6be62a",
+      "fromNode": "node-b9aa899a",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toNode": "node-b30d272d",
+      "label": "stix:indicates",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - b2806dec6f20.md"
+    },
+    {
+      "id": "edge-56ffbb11",
+      "fromNode": "node-c765dbcc",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "toNode": "node-e2766dd1",
+      "label": "stix:indicates",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - b345f1d009c5.md"
+    },
+    {
+      "id": "edge-50cfff54",
+      "fromNode": "node-81868275",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "toNode": "node-ae900d91",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - b385d984ba8a.md"
+    },
+    {
+      "id": "edge-55034e96",
+      "fromNode": "node-81868275",
+      "fromSide": "right",
+      "toSide": "left",
+      "toNode": "node-40b21452",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - c9c66478c9cf.md"
+    },
+    {
+      "id": "edge-f2c2b6bc",
+      "fromNode": "node-81868275",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toNode": "node-fd87ec86",
+      "label": "stix:uses",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - d080c1ea1dd7.md"
+    },
+    {
+      "id": "edge-eacba197",
+      "fromNode": "node-8e2ac99d",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "toNode": "node-e6377191",
+      "label": "stix:attributed-to",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - d84cf28393be.md"
+    },
+    {
+      "id": "edge-e2ac122f",
+      "fromNode": "node-d67563fa",
+      "fromSide": "left",
+      "toSide": "right",
+      "toNode": "node-6e5f10fb",
+      "label": "stix:attributed-to",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - e0ca2caa7fa0.md"
+    },
+    {
+      "id": "edge-24fbddee",
+      "fromNode": "node-e2766dd1",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "toNode": "node-8bc1e751",
+      "label": "stix:attributed-to",
+      "ctiStixRelationshipNote": "Examples/OASIS APT1/Generated Notes/SROs/relationship - fd5cda8bf45f.md"
+    }
+  ]
+}
