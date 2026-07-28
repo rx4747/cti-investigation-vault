@@ -10,13 +10,10 @@ modified:
 revoked:
 confidence: 50
 lang: en
-object_marking_refs: []
 abstract: "Normalize an indicator or observable, record provenance, assess validity, and decide its operational disposition."
-authors: []
-object_refs: []
-external_references: []
-granular_markings: []
-extensions: {}
+# Required Note property: uncomment and add at least one typed STIX note.
+# object_refs:
+#   - "[[Typed STIX object]]"
 ---
 
 # {{title}}
