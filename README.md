@@ -7,7 +7,7 @@
 [![Obsidian](https://img.shields.io/badge/Obsidian-vault-7c3aed)](https://obsidian.md)
 [![Template](https://img.shields.io/badge/GitHub-template-238636)](https://github.com/rx4747/cti-investigation-vault/generate)
 [![Plugin](https://img.shields.io/github/v/release/rx4747/cti-stix-workbench?label=workbench)](https://github.com/rx4747/cti-stix-workbench/releases/latest)
-[![Vault workflows](https://img.shields.io/badge/workflows-1.5.0-2563eb)](CHANGELOG.md)
+[![Workflow library](https://img.shields.io/badge/workflows-1.5.0-2563eb)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE)
 
 [Use this template](https://github.com/rx4747/cti-investigation-vault/generate) · [Download ZIP](https://github.com/rx4747/cti-investigation-vault/archive/refs/heads/main.zip) · [Install the plugin](https://community.obsidian.md/plugins/cti-stix-workbench) · [Sponsor](https://github.com/sponsors/rx4747)
@@ -30,11 +30,13 @@ creates local settings when you open your copy, and Git ignores them.
 3. Install and enable [CTI STIX Workbench](https://community.obsidian.md/plugins/cti-stix-workbench).
 4. Open `Examples/OASIS APT1/Generated Notes/Import Overview.md` to browse all
    76 linked objects immediately.
-5. Open `Examples/OASIS APT1/apt1.json`, then run **Open in STIX viewer** to
+5. Open `Examples/OASIS APT1/APT1 Investigation.canvas` to explore its 46
+   visible objects and 30 labeled STIX relationships.
+6. Open `Examples/OASIS APT1/apt1.json`, then run **Open in STIX viewer** to
    inspect the canonical Bundle without importing it.
-6. When you want an editable copy, run **Import STIX Bundle as notes**, choose a
+7. When you want an editable copy, run **Import STIX Bundle as notes**, choose a
    destination, and review the 76-object preview before confirming.
-7. Validate and export the imported folder to verify the semantic round trip.
+8. Validate and export the imported folder to verify the semantic round trip.
 
 The source Bundle includes APT1, related actors and identities, indicators,
 malware, tools, attack patterns, one Report, and 30 explicit Relationships. It
@@ -53,7 +55,7 @@ public OASIS validation example, not project-authored intelligence; its BSD
 | `04 Reports/` | Review-ready and finished intelligence products. |
 | `05 Sources/` | Evidence, provenance, reports, feeds, and collection notes. |
 | `Canvases/` | Workspace for visual investigation boards you create with Obsidian Canvas. |
-| `Examples/OASIS APT1/` | Official OASIS Bundle, license, and 76 generated browseable object notes. |
+| `Examples/OASIS APT1/` | Official OASIS Bundle, license, 76 generated browseable notes, and a generated investigation Canvas. |
 | `Templates/CTI Workflows/` | 23 practical templates, including the versioned 15-workflow analyst lifecycle library. |
 | `Templates/STIX 2.1/` | All 42 standalone object types and 12 predefined SCO extensions. |
 | `Exports/` | Local Bundle output; generated JSON is ignored. |
@@ -77,11 +79,11 @@ Ordinary links are contextual and are never silently converted into STIX
 Relationships. Directed Canvas edges follow the same `stix:<relationship-type>`
 rule.
 
-Bundle import creates typed Markdown notes and an import overview; it does not
-generate or arrange a Canvas. Create a Canvas in Obsidian, add the notes you
-want as file nodes, and use typed directed edges when a connection should
-become an exported STIX Relationship. Rearranging the Workbench viewer does not
-modify or create Canvas files.
+Bundle import creates typed Markdown notes and an import overview. Run
+**Generate canvas from current folder** from that overview when you want an
+editable visual scope, or run **Generate canvas from active STIX graph** from a
+typed note. Generated Canvases use file nodes and labeled relationship edges;
+rearranging the Workbench viewer itself never changes Canvas files.
 
 ## Template integrity
 
@@ -93,7 +95,7 @@ APT1 example. The APT1 generated-note snapshot has its own checksum manifest so
 CI can prove that every committed note still matches the pinned source Bundle.
 
 The 15 templates introduced across workflow library versions 1.3.0 through
-1.5.0 are also generated from the plugin's canonical catalog.
+1.5.0 are also generated from the plugin's canonical workflow definitions.
 [`.cti-workflow-manifest.json`](.cti-workflow-manifest.json) records their
 individual SHA-256 digests and must agree with [`VERSION`](VERSION).
 
