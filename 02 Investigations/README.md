@@ -1,14 +1,16 @@
 # Investigations
 
-Use one note per active investigation. Link the requirement, sources, relevant STIX object notes, working hypotheses, timeline, and eventual report.
+Use one note per active investigation. Link its intelligence requirement,
+sources, relevant STIX object notes, working hypotheses, timeline, gaps, and
+eventual report.
 
-Investigation notes organize analysis. Model an exportable investigation as a
-supported STIX type such as Grouping and link its `object_refs` to the included
+Investigation notes organize analysis but are not automatically STIX objects.
+When the investigation itself must be exported, represent it deliberately as a
+supported type such as Grouping and populate `object_refs` with the included
 typed notes.
 
-Start with the fully fictional [[Example Investigation]]. It uses only a
-reserved `.invalid` domain and TEST-NET-2 address, has backlinks from every
-included object, and opens in the starter
-[[Canvases/Example Investigation.canvas|Example Investigation Canvas]].
+For a realistic graph, import `Examples/OASIS APT1/apt1.json`. The official
+OASIS Bundle includes the APT1 Report and every object it references, making it
+a better starting point for learning the workflow than a hand-built toy case.
 
 Return to [[00 Home/CTI Workbench|CTI Workbench]].

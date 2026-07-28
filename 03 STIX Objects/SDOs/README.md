@@ -6,6 +6,9 @@ identities, indicators, malware, incidents, reports, tools, and
 vulnerabilities.
 
 Use one note per object. Normal wiki links support navigation and Graph view;
-only explicit `stix:` relationship declarations are exportable.
+only explicit STIX reference properties, Relationship notes, and `stix:`
+relationship declarations are exportable. The imported APT1 example shows how
+Intrusion Sets, Threat Actors, Indicators, Malware, Tools, Attack Patterns, and
+a Report connect in a real Bundle.
 
 Return to [[03 STIX Objects/README|STIX Objects]].
